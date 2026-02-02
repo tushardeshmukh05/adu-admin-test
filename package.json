@@ -1,0 +1,22 @@
+{
+  "name": "adu-admin",
+  "version": "1.0.0",
+  "description": "Admin APIs management",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js",
+    "link": "npm link ../adu-core ../adu-framework"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "adu-core": "file:../adu-core",
+    "adu-framework": "file:../adu-framework",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "http-status": "^2.1.0",
+    "joi": "^17.13.3"
+  }
+}
